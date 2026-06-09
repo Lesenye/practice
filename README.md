@@ -74,7 +74,17 @@ private fun navigateToAbout() {
     startActivity(intent)
 }
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------
-3.
+3.space + text field
+  Spacer(modifier = Modifier.height(20.dp))
+                    var DisplayList by remember { mutableStateOf("") }
+                    OutlinedTextField(
+                        value = DisplayList,
+                        onValueChange = { DisplayList = it },
+                        label = { Text("Display List") },
+                        placeholder = { Text("Display List") }
+                    )
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
