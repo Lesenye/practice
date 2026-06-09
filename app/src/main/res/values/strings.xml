@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">practice</string>
+    <string name="title_activity_suggestion">Suggestion</string>
+    <string name="title_activity_catalogue">Catalogue</string>
+    <string name="title_activity_kabza_de_small">KabzaDeSmall</string>
+    <string name="title_activity_kendrick_lamar">KendrickLamar</string>
+</resources>
